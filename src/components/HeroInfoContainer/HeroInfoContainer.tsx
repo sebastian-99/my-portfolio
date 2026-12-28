@@ -16,7 +16,7 @@ const HeroInfoContainer = () => {
   const heroLanguage = selectedLanguage.hero;
   return (
     <Container fluid className="px-3 py-5 portfolio-blue-bg">
-      <Row className="ms-0 ms-sm-1">
+      <Row className="ms-sm-1">
         <Col
           xs={12}
           sm={12}

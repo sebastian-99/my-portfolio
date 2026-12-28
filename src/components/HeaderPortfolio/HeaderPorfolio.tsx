@@ -13,6 +13,7 @@ const HeaderPortfolio = () => {
   const [isheaderFixed, setIsHeaderFixed] = useState(false);
   const { language, toggleLanguage, selectedLanguage } = useLanguage();
   const navLanguage = selectedLanguage.nav;
+
   const handlerNavClick = (e: MouseEvent, targetId: string) => {
     e.preventDefault();
     const element = document.getElementById(targetId);
@@ -39,6 +40,10 @@ const HeaderPortfolio = () => {
       left: 0,
       behavior: "instant",
     });
+  };
+
+  const handlerModalClose = () => {
+    setIsShowing(false);
   };
 
   useEffect(() => {
@@ -132,10 +137,9 @@ const HeaderPortfolio = () => {
                 className="bg-info"
               />
               <Navbar.Offcanvas id="basic-navbar-nav">
-                <Offcanvas.Header
-                  closeButton
-                  className="portfolio-blue-bg"
-                ></Offcanvas.Header>
+                <Offcanvas.Header className="portfolio-blue-bg justify-content-end">
+                  <Button onClick={handlerModalClose}>X</Button>
+                </Offcanvas.Header>
                 <Offcanvas.Body className="portfolio-blue-bg">
                   <Row className="w-100">
                     <Col
