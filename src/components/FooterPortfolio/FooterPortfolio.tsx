@@ -22,7 +22,7 @@ const FooterPortfolio = () => {
 
       <Stack className="align-items-center mt-3 mb-4 mb-sm-3">
         <FontAwesomeIcon icon={faLocationDot} color="white" className="mb-2" />
-        <p className="text-white">
+        <p className="text-white text-center">
           Temoaya, <span className="fw-semibold">Estado De México</span> /
           Venustiano Carranza,{" "}
           <span className="fw-semibold">Ciudad De México</span>
@@ -33,33 +33,33 @@ const FooterPortfolio = () => {
       <Row className="text-center">
         <Col xs={12} md={6} className="mb-4 mb-md-0">
           <FontAwesomeIcon icon={faPhone} color="white" className="mb-2" />
-          <Stack
-            direction="horizontal"
-            gap={3}
-            className="justify-content-center"
-          >
-            <a href="tel:+525567739793" className="text-white">
-              +52 556 773 9793
-            </a>
-            <a href="tel:+522206021781" className="text-white">
-              +52 220 602 1781
-            </a>
-          </Stack>
+          <Row className="my-2">
+            <Col className="d-lg-flex justify-content-lg-end" xs={12} md={6}>
+              <a href="tel:+525567739793" className="text-white">
+                +52 556 773 9793
+              </a>
+            </Col>
+            <Col className="d-lg-flex justify-content-lg-start" xs={12} md={6}>
+              <a href="tel:+522206021781" className="text-white">
+                +52 220 602 1781
+              </a>
+            </Col>
+          </Row>
         </Col>
         <Col xs={12} md={6}>
           <FontAwesomeIcon icon={faMailBulk} color="white" className="mb-2" />
-          <Stack
-            direction="horizontal"
-            gap={3}
-            className="justify-content-center"
-          >
-            <a href="mailto:seadc99@hotmail.com" className="text-white">
-              seadc99@hotmail.com
-            </a>
-            <a href="mailto:al221810693@gmail.com" className="text-white">
-              al221810693@gmail.com
-            </a>
-          </Stack>
+          <Row className="my-2">
+            <Col className="d-lg-flex justify-content-lg-end" xs={12} md={6}>
+              <a href="mailto:seadc99@hotmail.com" className="text-white">
+                seadc99@hotmail.com
+              </a>
+            </Col>
+            <Col className="d-lg-flex justify-content-lg-start" xs={12} md={6}>
+              <a href="mailto:al221810693@gmail.com" className="text-white">
+                al221810693@gmail.com
+              </a>
+            </Col>
+          </Row>
         </Col>
       </Row>
     </footer>

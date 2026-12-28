@@ -34,6 +34,11 @@ const HeaderPortfolio = () => {
   const handlerLanguage = (value: string) => {
     toggleLanguage(value);
     localStorage.setItem("language", value);
+    window.scrollTo({
+      top: 0,
+      left: 0,
+      behavior: "instant",
+    });
   };
 
   useEffect(() => {
@@ -187,7 +192,11 @@ const HeaderPortfolio = () => {
                       <Nav className="me-auto justify-content-end align-items-lg-center">
                         <NavDropdown
                           className="bg-light rounded-2 text-start text-lg-center h-100 my-4 my-lg-0"
-                          title={language.toLocaleUpperCase()}
+                          title={
+                            <span className="ms-3 ms-lg-0">
+                              {language.toLocaleUpperCase()}
+                            </span>
+                          }
                         >
                           <NavDropdown.Item
                             className={`${language == "en" ? HeaderStyles["selected-language"] : HeaderStyles["select-language"]}`}
