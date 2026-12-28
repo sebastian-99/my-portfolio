@@ -39,7 +39,11 @@ const FooterPortfolio = () => {
                 +52 556 773 9793
               </a>
             </Col>
-            <Col className="d-lg-flex justify-content-lg-start" xs={12} md={6}>
+            <Col
+              className="d-lg-flex justify-content-lg-start mt-2 mt-md-0"
+              xs={12}
+              md={6}
+            >
               <a href="tel:+522206021781" className="text-white">
                 +52 220 602 1781
               </a>
@@ -54,7 +58,11 @@ const FooterPortfolio = () => {
                 seadc99@hotmail.com
               </a>
             </Col>
-            <Col className="d-lg-flex justify-content-lg-start" xs={12} md={6}>
+            <Col
+              className="d-lg-flex justify-content-lg-start mt-2 mt-md-0"
+              xs={12}
+              md={6}
+            >
               <a href="mailto:al221810693@gmail.com" className="text-white">
                 al221810693@gmail.com
               </a>
